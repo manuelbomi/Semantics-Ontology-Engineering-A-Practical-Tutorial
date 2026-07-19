@@ -1,0 +1,6 @@
+rdflib==7.6.0
+owlready2==0.47
+owlrl==7.1.2
+pyshacl==0.29.0
+networkx==3.4.2
+pytest==8.3.4
