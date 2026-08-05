@@ -5,8 +5,7 @@ SPARQL, SHACL, and reasoning** — ending with the part most tutorials skip:
 how these tools **ground LLM-based agents** so they answer from facts
 instead of guesses.
 
-
-[!NOTE]
+> [!NOTE]
 > RDF: Resource Description Framework
 > OWL: Web Ontology Language
 > SPARQL: SPARQL Protocol and RDF Query Language
