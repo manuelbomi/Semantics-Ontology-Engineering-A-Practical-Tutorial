@@ -5,6 +5,12 @@ SPARQL, SHACL, and reasoning** — ending with the part most tutorials skip:
 how these tools **ground LLM-based agents** so they answer from facts
 instead of guesses.
 
+[!NOTE]
+> RDF: Resource Description Framework
+> OWL: Web Ontology Language
+> SPARQL: SPARQL Protocol and RDF Query Language
+> SHACL: Shapes Constraint Language
+
 This is project 1 of a 3-part portfolio. The other two apply these exact
 techniques to real industrial domains:
 
