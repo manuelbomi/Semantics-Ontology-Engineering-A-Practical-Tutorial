@@ -32,7 +32,7 @@ populated instance of that model. Together they give an AI system:
 
 - **A shared vocabulary** — "Compressor," "locatedIn," "FailureMode" mean one precise thing across every team and every system that touches the graph.
 - **Inference** — a reasoner derives new true facts from existing ones (e.g., "every Compressor is Equipment") without anyone writing that triple by hand.
-- **Validation** — SHACL shapes catch bad data before it corrupts downstream decisions.
+- **Validation** — SHACL shapes catch bad data before it corrupts downstream decisions. The Shapes Constraint Language (SHACL) is a widely-supported W3C standard that lets us describe conditions that a dataset must meet. As with RDFS schemas and OWL ontologies, SHACL contains metadata about datasets, but this metadata serves a different purpose: to help validate the data instead of enabling inferencing.
 - **Groundable answers** — an agent can translate a question into a query, run it, and answer *only* from what comes back — which is what makes its output auditable.
 
 ```mermaid
